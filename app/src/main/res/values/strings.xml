@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aether Agent</string>
+    <string name="accessibility_service_label">Aether Autonomous Control</string>
+    <string name="accessibility_service_description">Allows Aether Agent to read on-screen UI elements and perform hands-free taps, swipes, scrolling, and text entry across apps on your behalf.</string>
+    <string name="notification_service_label">Aether Notification Context</string>
+</resources>
